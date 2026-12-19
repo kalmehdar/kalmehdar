@@ -4,7 +4,7 @@ Co-founder & CTO of KeyProof. I study IT Management for Business at the Universi
 
 ## KeyProof
 
-[KeyProof](https://keyproof.co.uk) gives independent UK car hire firms one link per hire. Every hire, checked and on record: the hirer's photo ID is matched to a live selfie through Stripe Identity, they give the firm a DVLA check code, which the firm checks on gov.uk, they sign the firm's own agreement, and handover and return photos land on one sealed record. KeyProof keeps the evidence. The firm makes every call.
+[KeyProof](https://keyproof.co.uk) gives independent UK car hire firms one link per hire. Every hire, checked and on record: the hirer's photo ID is matched to a live selfie through Stripe Identity, they give the firm a DVLA check code, which the firm checks on gov.uk, and handover and return photos land on one sealed record. KeyProof keeps the evidence. The firm makes every call.
 
 Private beta begins 4 January 2027. Public launch 6 April 2027.
 
