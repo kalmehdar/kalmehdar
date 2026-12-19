@@ -17,7 +17,7 @@ My side is product and delivery. I set the scope, write the rules and direct the
 
 ## Outside the product
 
-A homelab on a second-hand HP mini PC: Proxmox, 16 containers behind Tailscale, monitoring and alerting, and encrypted off-site backups with the restore tested end to end. I built it to understand the infrastructure I'm responsible for.
+A homelab on a two-node Proxmox cluster behind Tailscale, with monitoring and alerting, and encrypted off-site backups with the restore tested end to end. I built it to understand the infrastructure I'm responsible for.
 
 ## Public repos
 
@@ -30,7 +30,7 @@ A homelab on a second-hand HP mini PC: Proxmox, 16 containers behind Tailscale, 
 
 ## Next
 
-Working towards AZ-900, targeting December 2026, then PRINCE2 Foundation.
+Working towards AZ-900, targeting January 2027, then PRINCE2 Foundation.
 
 ## Elsewhere
 
